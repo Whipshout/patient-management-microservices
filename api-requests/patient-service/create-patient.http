@@ -1,0 +1,12 @@
+### POST request to create a patient
+POST http://lb-575b0066.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Cloud magical with localstack",
+  "email": "awslocalstack2@acount.com",
+  "address": "000 secondary street",
+  "dateOfBirth": "2000-10-14",
+  "registeredDate": "2025-11-28"
+}
